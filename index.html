@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sisipho's Online Tools</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #1a237e, #0d47a1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background-color: rgba(0, 0, 64, 0.85);
+      color: white;
+      padding: 40px 30px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+    .cta-button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #00bcd4;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #0097a7;
+    }
+    .hidden-field {
+      display: none;
+    }
+    #fallback-message {
+      display: none;
+      color: #ffcc00;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Sisipho's Online Tools</h1>
+    <p>Access powerful tools to simplify your digital life. No signup, no cost.</p>
+
+    <!-- Honeypot field -->
+    <input type="text" name="email" class="hidden-field" autocomplete="off" />
+
+    <!-- CTA Button -->
+    <button class="cta-button" onclick="redirectUser()">Continue</button>
+
+    <!-- Fallback Message -->
+    <div id="fallback-message">
+      ⚠️ Oops! Looks like you didn’t pass the vibe check. Try again like a human.
+    </div>
+  </div>
+
+  <script>
+    let mouseMoved = false;
+    document.addEventListener('mousemove', () => {
+      mouseMoved = true;
+    });
+
+    function redirectUser() {
+      const honeypot = document.querySelector('input[name="email"]').value;
+      const fallback = document.getElementById('fallback-message');
+
+      if (honeypot || !mouseMoved) {
+        fallback.style.display = 'block';
+        return;
+      }
+
+      window.location.href = "https://exe.io/ndw1Xx9K";
+    }
+  </script>
+</body>
+</html>
